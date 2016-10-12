@@ -10,10 +10,10 @@ The profile page is divided into three sections. The first section contains the 
 - Settings: the account control page which allows users to edit their profiles and any other aspects related to the account.
 
 ### Notifications
+The notifications page is where users can be notified about a new friend request, a new friend's event, an update about an event they sign in....etc
 
 ### Friends
-
-### Search
+This page show the user's friends list. They can add new friends using their facebook, google or twitter accounts.
 
 ### Sign In / Sign Up
 
