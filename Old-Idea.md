@@ -9,7 +9,7 @@ Young people (aged 30 and below)
 ##Main Features that will be worked on
 
 * Display news-content on Map using GPS
-   * This will show all the uploaded events
+   * This will show all the uploaded news by other users
 
 * Choose tags on the map to see the information
    * This will be done by tapping on specific tag
