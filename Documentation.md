@@ -111,7 +111,7 @@ https://s15.postimg.org/yh9g2hykb/image.jpg
 
 * Third standup meeting, presented the implemented prototype in front of the tutors
 * Continuation of development
-* Prepared script for promotional material (promo video)
+* Prepared script for promotional material (https://github.com/deco3500/DJMZ/wiki/Script-for-promotional-video)
 * Making of promotional video with script audio
 
 **Week 13**
