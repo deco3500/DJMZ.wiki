@@ -2,7 +2,9 @@
 
 https://www.youtube.com/watch?v=A0BBFcOZL5E
 
-**Prototype:**
+**Mobile Web Prototype:**
+
+http://simplifyweb.github.io/djmz
 
 **Problem space:**
 
@@ -22,5 +24,10 @@ DJMZ created a mobile compatible web application (Night Pidgeon) which focuses o
 * Users can manage their profile
 * Users can invite their friends to events
 * Users can accept or deny the invitations
+
+**Process:**
+
+https://s13.postimg.org/hr0qaehnb/Final_Process.jpg
+
 
 
