@@ -8,4 +8,4 @@
 
 
 **[Link for Google Form Questionnaire](https://goo.gl/forms/URCMGrQbzTHW8b7g1)**<br>
-**[Link for Google Form Questionnaire Responses](https://docs.google.com/spreadsheets/d/1Q6Q08EqvgpAlUzg6Og8_kWHbAm4fCgX5Pc-YGFUhFsY/edit?usp=sharing)**
+**[Link for Google Form Questionnaire Responses & Summery](https://docs.google.com/spreadsheets/d/1Q6Q08EqvgpAlUzg6Og8_kWHbAm4fCgX5Pc-YGFUhFsY/edit?usp=sharing)**
