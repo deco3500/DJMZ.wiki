@@ -68,7 +68,7 @@ DJMZ created a mobile compatible web application (Night Pidgeon) which focuses o
 **Week 9**
 
 * Based on the feedback from the tutors we narrowed down our idea. Instead of providing all categories of news, we are focusing only on night events that are happening nearby pubs/clubs
-* Documented information about new application idea (https://github.com/deco3500/DJMZ/wiki/Infos) and also documented description for each   page (https://github.com/deco3500/DJMZ/wiki/Description-for-each-page)
+* Documented information about new application idea (https://github.com/deco3500/DJMZ/wiki/2--The-New-Idea) and also documented description for each   page ()
 * Brainstorming session to refine the paper prototype based on new idea
 
 **Images of paper prototype of new idea**
