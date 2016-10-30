@@ -119,16 +119,29 @@ https://s15.postimg.org/yh9g2hykb/image.jpg
 * Final prototype demonstration
 
 **Roles:**
-| Names             | Student Number |        Roles                                               |
-| :---------------: |:--------------:| :---------------------------------------------------------|
-| Debbie Sanchez    | 43295269       | Team Leader, Front-end Development                          |
-|                   |                | In charge of team deliverable submission and sets agenda for group meetings. Will set up the development environment for the team and assist in member issues. Represents the team when communicating with tutors/lecturer.|
-| Miral Patel       | 43978281       | Documentation, Time Keeper, Design, Front-end testing          |
-|                   |                | Kept track of team deliverable due dates and follows up with individual tasks assigned to each member. Did documentation and created paper prototype for application and also developed interactivity and design for the app|
-| Jin Shin          | 43401248       | Front-end Development, Content generation |
-|                   |                |focus on the content on the web application.|
-| Zainab Alnaboud   | 43131394       | Promotional Material, Design, Front-end testing           |
-|                   |                | In charge on: user testing, creating paper & electronic prototype, and developing the interactivity & design for the application. Prepared promotional video |
+
+**1. Debbie Sanchez(43295269)**
+* Team Leader
+* Front-end Development 
+* Survey
+
+
+**2. Miral Patel(43978281)**
+* Documentation
+* Time keeper 
+* arranged group meetings 
+* Design (created paper prototype for application and developed interactivity and design for the application)
+
+
+**3. Jin Shin(43401248)** 
+* Front-end developement
+* Content generation
+
+**4. Zainab Alnaboud(43131394)**
+
+* Design (created electronic prototype and developed the interactivity & design for the application)
+* Promotional Video
+
 
 
 
