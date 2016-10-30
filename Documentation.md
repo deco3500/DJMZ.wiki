@@ -68,8 +68,10 @@ https://s3.postimg.org/cmyum0ayb/Old_Prototype.jpg
 **Week 9**
 
 * Based on the feedback from the tutors we narrowed down our idea. Instead of providing all categories of news, we are focusing only on night events that are happening nearby pubs/clubs
-* Documented information about new application idea (see “info” page in wiki) and also documented description for each   page (see “Description for each page” page in wiki)
+* Documented information about new application idea (https://github.com/deco3500/DJMZ/wiki/Infos) and also documented description for each   page (https://github.com/deco3500/DJMZ/wiki/Description-for-each-page)
 * Brainstorming session to refine the paper prototype based on new idea
+
+
 
 
 
