@@ -29,5 +29,33 @@ DJMZ created a mobile compatible web application (Night Pidgeon) which focuses o
 
 https://s13.postimg.org/hr0qaehnb/Final_Process.jpg
 
+**Week 5-6 (Research Phase):**
+
+* Research on what news channels delivers to consumers and what they lack. What type of news do people want to know?
+* Individually came up with challenges (news dilemma) that we would like to address in this course
+
+**Week 6-7 (Idea Generation Phase):**
+
+* Brainstorming session to finalize the idea
+* Finalize the project idea
+* Presented the idea in workshop (oral pitch)
+* Got feedback on the idea (from tutors and classmates)
+* Research on different features that we would like to put in our solution and how it is different from existing solution
+* Brainstorming session for finalizing features
+    * Decided to provide different categories of local news (local events, food, transportation etc.)
+
+**Week 8**
+
+* Two of us came up with paper prototypes
+
+**Images of paper prototype:**
+
+https://s22.postimg.org/vo9kjskyp/new_doc_20_1.jpg
+https://s12.postimg.org/t3r5rn3t9/new_doc_20_2.jpg
+https://s22.postimg.org/6tcce2541/new_doc_20_3.jpg
+https://s22.postimg.org/y6vjhmws1/IMG_7721.jpg
+
+
+
 
 
