@@ -12,7 +12,7 @@ Most people that like to go out at night with their friends would appreciate an 
 
 **Solution:**
 
-DJMZ created a mobile compatible web application (Night Pidgeon) which focuses on providing information of events happening in pubs/clubs/bars within the user’s vicinity. It offers certain functionalities to address above mentioned news dilemma. 
+DJMZ created a mobile compatible web application (Night Pigeon) which focuses on providing information of events happening in pubs/clubs/bars within the user’s vicinity. It offers certain functionalities to address above mentioned news dilemma. 
 
 **Functionalities:**
 
@@ -68,7 +68,7 @@ DJMZ created a mobile compatible web application (Night Pidgeon) which focuses o
 **Week 9**
 
 * Based on the feedback from the tutors we narrowed down our idea. Instead of providing all categories of news, we are focusing only on night events that are happening nearby pubs/clubs
-* Documented information about new application idea (https://github.com/deco3500/DJMZ/wiki/2--The-New-Idea) and also documented description for each   page ()
+* Documented information about new application idea (https://github.com/deco3500/DJMZ/wiki/2--The-New-Idea) and also documented description for each   page (https://github.com/deco3500/DJMZ/wiki/4--Description-for-Each-Page)
 * Brainstorming session to refine the paper prototype based on new idea
 
 **Images of paper prototype of new idea**
