@@ -7,7 +7,7 @@ In addition, users can post new event using the add new post icon on the bottom 
 ### Profile
 The profile page is divided into three sections. The first section contains the user's name and display name. The second section shows the user's badge counts (badges are use on the website as a user treatment to motivate users to use the app). The last section contains the following links: 
 * **Your Places:** a page to show the user fav+ places
-* **Your Events:** a page to allow user to see the private events they have created to see who is coming and who is not, and edit the details of the event or invite more friends. 
+* **Your Events:** a page to allow user to create events, see the private events they have created and see who is coming and who is not, and edit the details of the event or invite more friends. 
 * **Settings:** the account control page which allows users to edit their profiles and any other aspects related to the account.
 
 ### Notifications
