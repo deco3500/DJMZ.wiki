@@ -43,7 +43,7 @@ DJMZ created a mobile compatible web application (Night Pidgeon) which focuses o
 * Research on different features that we would like to put in our solution and how it is different from existing solution
 * Brainstorming session for finalizing features
     * Decided to provide different categories of local news (local events, food, transportation etc.)
-* Created document for the finalized idea (https://github.com/deco3500/DJMZ/wiki/Old-Idea)
+* Created document for the finalized idea (https://github.com/deco3500/DJMZ/wiki/1--Original-Idea)
 
 **Week 8**
 
