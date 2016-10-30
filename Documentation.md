@@ -71,6 +71,51 @@ https://s3.postimg.org/cmyum0ayb/Old_Prototype.jpg
 * Documented information about new application idea (https://github.com/deco3500/DJMZ/wiki/Infos) and also documented description for each   page (https://github.com/deco3500/DJMZ/wiki/Description-for-each-page)
 * Brainstorming session to refine the paper prototype based on new idea
 
+**Images of paper prototype of new idea**
+
+https://s16.postimg.org/ubn3nwyqd/IMG_7722.jpg
+https://s13.postimg.org/mwi5xbocn/IMG_7723.jpg
+
+* Finalize the new paper prototype
+* Re-design the prototype in Photoshop
+
+**New Prototype in images**
+
+https://s11.postimg.org/i1crwof3n/image.jpg
+https://s18.postimg.org/6v751foix/image.jpg
+https://s12.postimg.org/atgld1ln1/image.jpg
+https://s12.postimg.org/ormnib0nh/image.jpg
+https://s16.postimg.org/nvmcyphmt/image.jpg
+https://s15.postimg.org/yh9g2hykb/image.jpg
+
+* Workshop discussion of making user survey (https://goo.gl/forms/cBVwihmG7Jqr1U6b2)
+* Designed Google form (questionnaire)
+* Asked multiple people to fill up the user survey
+* Compiled survey responses (https://github.com/deco3500/DJMZ/wiki/Survey-Results)
+
+**Week 10**
+
+* Front-end coding on the new idea and added some features based on survey results
+* Second standup meeting, presented new idea in front of the tutors, showed new paper prototype, showed implemented prototype
+
+**Week 11**
+
+* Continuation of front-end development
+
+**Week 12**
+
+* Third standup meeting, presented the implemented prototype in front of the tutors
+* Continuation of development
+* Prepared script for promotional material (promo video)
+* Making of promotional video with script audio
+
+**Week 13**
+
+Final prototype demonstration
+
+
+
+
 
 
 
