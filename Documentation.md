@@ -82,10 +82,15 @@ https://s13.postimg.org/mwi5xbocn/IMG_7723.jpg
 **New Prototype in images**
 
 https://s11.postimg.org/i1crwof3n/image.jpg
+
 https://s18.postimg.org/6v751foix/image.jpg
+
 https://s12.postimg.org/atgld1ln1/image.jpg
+
 https://s12.postimg.org/ormnib0nh/image.jpg
+
 https://s16.postimg.org/nvmcyphmt/image.jpg
+
 https://s15.postimg.org/yh9g2hykb/image.jpg
 
 * Workshop discussion of making user survey (https://goo.gl/forms/cBVwihmG7Jqr1U6b2)
