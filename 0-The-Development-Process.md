@@ -91,7 +91,7 @@ DJMZ created a mobile compatible web application (Night Pigeon) which focuses on
 * Workshop discussion of making user survey (https://goo.gl/forms/cBVwihmG7Jqr1U6b2)
 * Designed Google form (questionnaire)
 * Asked multiple people to fill up the user survey
-* Compiled survey responses (https://github.com/deco3500/DJMZ/wiki/Survey-Results)
+* Compiled survey responses (https://github.com/deco3500/DJMZ/wiki/5--Survey-Results)
 
 **Week 10**
 
