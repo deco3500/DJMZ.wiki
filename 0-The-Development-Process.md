@@ -106,7 +106,7 @@ DJMZ created a mobile compatible web application (Night Pigeon) which focuses on
 
 * Third standup meeting, presented the implemented prototype in front of the tutors
 * Continuation of development
-* Prepared script for promotional material (https://github.com/deco3500/DJMZ/wiki/Script-for-promotional-video)
+* Prepared script for promotional material (https://github.com/deco3500/DJMZ/wiki/6--The-Promotional-Video-Script)
 * Making of promotional video with script audio
 
 **Week 13**
