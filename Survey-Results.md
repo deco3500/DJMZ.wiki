@@ -7,5 +7,5 @@
 * Thus, most of the people choose those places which have less drink prices and good DJ/ band events. And as a second        preference promotions and crowdness.
 
 
-**[Link for Google Form Questionnaire](https://goo.gl/forms/URCMGrQbzTHW8b7g1)**
+**[Link for Google Form Questionnaire](https://goo.gl/forms/URCMGrQbzTHW8b7g1)**<br>
 **[Link for Google Form Questionnaire Responses](https://docs.google.com/spreadsheets/d/1Q6Q08EqvgpAlUzg6Og8_kWHbAm4fCgX5Pc-YGFUhFsY/edit?usp=sharing)**
