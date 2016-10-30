@@ -2,7 +2,7 @@
 The app is focusing on the local events but more specifically night entertainment events. This is only partial feature of the app and there will be more categories of the news that the app shows. In this prototype, the local clubs, pubs, bars will appear on the map based on the user location or set location and once the user clicks on the map pin, it will show a various informations such as, range of drinks and prices, special events,  about the clubs/pub 
 
 #Who would use the app?
-* 
+The main demographic of users would be those who desire an easy way to gather informations on various drink places around their current or set locations. Furthermore, the application is intended to provide simple and efficient way to organize a group hangout with those information given. 
 
 #What type of news is the app showing?
 The news displayed on the app would be informal user created news ranging from a local traffic to events. However, in this prototype we will be mainly focusing on the local events such as 
