@@ -1,11 +1,11 @@
 **About liquor licensees**
 
-Licensees are prohibited from disclosing liquor sale price, discounts, free liquor (with exception of restaurant and cafes)
-Extends to not allowing anyone to do so for them
-Cannot advertise happy hours outside their premises
-Happy hours advertising permitted for patrons inside premises
-Allowed to do theme nights especially student nights
-Free liquor sampling on-site allowed
+* Licensees are prohibited from disclosing liquor sale price, discounts, free liquor (with exception of restaurant and cafes)
+* Extends to not allowing anyone to do so for them
+* Cannot advertise happy hours outside their premises
+* Happy hours advertising permitted for patrons inside premises
+* Allowed to do theme nights especially student nights
+* Free liquor sampling on-site allowed
 
 https://www.business.qld.gov.au/industry/liquor-gaming/liquor/compliance-licensees/advertising-promotions
 
