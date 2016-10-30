@@ -55,6 +55,24 @@ https://s12.postimg.org/t3r5rn3t9/new_doc_20_2.jpg
 https://s22.postimg.org/6tcce2541/new_doc_20_3.jpg
 https://s22.postimg.org/y6vjhmws1/IMG_7721.jpg
 
+* Finalized into one prototype (by combining both designs)
+
+**Prototype in Photoshop:**
+
+https://s3.postimg.org/cmyum0ayb/Old_Prototype.jpg
+
+* Started front-end development
+* First standup meeting, presented the idea and the paper prototype in front of the tutors
+* Received tutor feedback
+
+**Week 9**
+
+* Based on the feedback from the tutors we narrowed down our idea. Instead of providing all categories of news, we are focusing only on night events that are happening nearby pubs/clubs
+* Documented information about new application idea (see “info” page in wiki) and also documented description for each   page (see “Description for each page” page in wiki)
+* Brainstorming session to refine the paper prototype based on new idea
+
+
+
 
 
 
