@@ -1,4 +1,4 @@
-**About liquor licensees**
+**About liquor licence**
 
 * Licensees are prohibited from disclosing liquor sale price, discounts, free liquor (with exception of restaurant and cafes)
 * Extends to not allowing anyone to do so for them
