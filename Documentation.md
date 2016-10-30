@@ -128,7 +128,6 @@ https://s15.postimg.org/yh9g2hykb/image.jpg
 
 **2. Miral Patel(43978281)**
 * Documentation
-* Time keeper 
 * arranged group meetings 
 * Design (created paper prototype for application and developed interactivity and design for the application)
 
