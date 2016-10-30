@@ -12,7 +12,7 @@ Young people (aged 30 and below)
    *This will show all the uploaded events
 
 * Choose tags on the map to see the information
-   * This will be done by tapping on specific tag
+   *This will be done by tapping on specific tag
 
 * Search specific news-content
 
