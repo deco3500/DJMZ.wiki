@@ -27,7 +27,7 @@ DJMZ created a mobile compatible web application (Night Pidgeon) which focuses o
 
 **Process:**
 
-https://s13.postimg.org/hr0qaehnb/Final_Process.jpg
+[![Final Process.jpg](https://s13.postimg.org/hr0qaehnb/Final_Process.jpg)](https://postimg.org/image/v7xot9ryr/)
 
 **Week 5-6 (Research Phase):**
 
