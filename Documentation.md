@@ -72,7 +72,7 @@ DJMZ created a mobile compatible web application (Night Pidgeon) which focuses o
 
 **Images of paper prototype of new idea**
 
-[![Old_Prototype.jpg](https://s3.postimg.org/cmyum0ayb/Old_Prototype.jpg)](https://postimg.org/image/w4ti1y7vz/)
+[![IMG_7722.jpg](https://s16.postimg.org/ubn3nwyqd/IMG_7722.jpg)](https://postimg.org/image/rubcgnett/)
 [![IMG_7723.jpg](https://s13.postimg.org/mwi5xbocn/IMG_7723.jpg)](https://postimg.org/image/446atqryb/)
 
 * Finalize the new paper prototype
