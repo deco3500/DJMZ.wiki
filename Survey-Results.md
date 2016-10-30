@@ -1,5 +1,11 @@
+**Summary of the survey:**
+
 * 45% of the students aged 18-25 (youngsters) likes to go out at night twice in a week
 * Most of them like to go out with 2-6 people and some of them like to go in big group having more than 6 people
 * But, 60% of them find it difficult to scheduling time to go out with their friends
 * More than half (65%) people leave the bars/pubs because of bad music and overpriced drinks
 * Thus, most of the people choose those places which have less drink prices and good DJ/ band events. And as a second        preference promotions and crowdness.
+
+**Link for Google Form Questionnaire:**
+
+https://docs.google.com/forms/d/10N-2RpFtfheZYU7q8fxY1d_WXgET3SUfS2_tAQtGSaE/edit
